@@ -1,8 +1,11 @@
-const {register,login,forgetPassword,resetPassword} = require("../controllers/authController");
 const express = require("express");
 const router = express.Router();
-router.post("/register",register);
-router.post("/login",login)
-router.post("/forget-password",forgetPassword);
-router.post("/reset-password/:token",resetPassword)
+
+const authController = require("../controllers/authController");
+
+router.post("/register", authController.register);
+router.post("/login", authController.login);
+router.post("/forgot-password", authController.forgotPassword);
+router.post("/reset-password/:token", authController.resetPassword);
+
 module.exports = router;

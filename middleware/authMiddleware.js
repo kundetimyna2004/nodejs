@@ -10,7 +10,7 @@ const authMiddleware = (req,res,next)=>{
         if(flag){
             next();
         }else{
-            return res.status(400).json({"message":"Invalid Tokne"});
+            return res.status(400).json({"message":"Invalid Token"});
         }
     }catch(err){
         console.log(err);

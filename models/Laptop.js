@@ -1,3 +1,4 @@
+
 const mongoose = require("mongoose");
 const laptopSchema = new mongoose.Schema({
     pid:{type:String,required:true},
